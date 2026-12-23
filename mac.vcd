@@ -1,0 +1,110 @@
+$date
+	Tue Dec 22 12:53:00 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module mac_tb $end
+$var wire 32 ! acc [31:0] $end
+$var reg 8 " a [7:0] $end
+$var reg 8 # b [7:0] $end
+$var reg 1 $ clk $end
+$var reg 1 % en $end
+$var reg 1 & rst_n $end
+$scope module dut $end
+$var wire 8 ' a [7:0] $end
+$var wire 8 ( b [7:0] $end
+$var wire 1 $ clk $end
+$var wire 1 % en $end
+$var wire 1 & rst_n $end
+$var wire 8 ) product [7:0] $end
+$var reg 32 * acc [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b0 *
+b0 )
+b0 (
+b0 '
+0&
+0%
+0$
+b0 #
+b0 "
+b0 !
+$end
+#5
+1$
+#10
+0$
+#12
+1&
+#15
+1$
+#20
+1%
+b1111 )
+b11 #
+b11 (
+b101 "
+b101 '
+0$
+#25
+b1111 !
+b1111 *
+1$
+#30
+b10 #
+b10 (
+b1000 )
+b100 "
+b100 '
+0$
+#35
+b10111 !
+b10111 *
+1$
+#40
+b100 #
+b100 (
+b11110100 )
+b11111101 "
+b11111101 '
+0$
+#45
+b1011 !
+b1011 *
+1$
+#50
+0%
+0$
+#55
+1$
+#60
+1%
+b101 #
+b101 (
+b1010 )
+b10 "
+b10 '
+0$
+#65
+b10101 !
+b10101 *
+1$
+#70
+0$
+#75
+b11111 !
+b11111 *
+1$
+#80
+0$
